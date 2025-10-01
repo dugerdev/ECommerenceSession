@@ -1,0 +1,205 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\muham\\OneDrive\\Desktop\\Software.F\u0131le2\\ECommerenceSession\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A67574-A8C0-440B-9BA0-639ABEC2F2A7}|ECommerenceSession\\ECommerenceSession.csproj|c:\\users\\muham\\onedrive\\desktop\\software.f\u0131le2\\ecommerencesession\\ecommerencesession\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B2A67574-A8C0-440B-9BA0-639ABEC2F2A7}|ECommerenceSession\\ECommerenceSession.csproj|solutionrelative:ecommerencesession\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A67574-A8C0-440B-9BA0-639ABEC2F2A7}|ECommerenceSession\\ECommerenceSession.csproj|c:\\users\\muham\\onedrive\\desktop\\software.f\u0131le2\\ecommerencesession\\ecommerencesession\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B2A67574-A8C0-440B-9BA0-639ABEC2F2A7}|ECommerenceSession\\ECommerenceSession.csproj|solutionrelative:ecommerencesession\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A67574-A8C0-440B-9BA0-639ABEC2F2A7}|ECommerenceSession\\ECommerenceSession.csproj|c:\\users\\muham\\onedrive\\desktop\\software.f\u0131le2\\ecommerencesession\\ecommerencesession\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2A67574-A8C0-440B-9BA0-639ABEC2F2A7}|ECommerenceSession\\ECommerenceSession.csproj|solutionrelative:ecommerencesession\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A67574-A8C0-440B-9BA0-639ABEC2F2A7}|ECommerenceSession\\ECommerenceSession.csproj|c:\\users\\muham\\onedrive\\desktop\\software.f\u0131le2\\ecommerencesession\\ecommerencesession\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B2A67574-A8C0-440B-9BA0-639ABEC2F2A7}|ECommerenceSession\\ECommerenceSession.csproj|solutionrelative:ecommerencesession\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A67574-A8C0-440B-9BA0-639ABEC2F2A7}|ECommerenceSession\\ECommerenceSession.csproj|c:\\users\\muham\\onedrive\\desktop\\software.f\u0131le2\\ecommerencesession\\ecommerencesession\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2A67574-A8C0-440B-9BA0-639ABEC2F2A7}|ECommerenceSession\\ECommerenceSession.csproj|solutionrelative:ecommerencesession\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A67574-A8C0-440B-9BA0-639ABEC2F2A7}|ECommerenceSession\\ECommerenceSession.csproj|c:\\users\\muham\\onedrive\\desktop\\software.f\u0131le2\\ecommerencesession\\ecommerencesession\\helpers\\sessionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2A67574-A8C0-440B-9BA0-639ABEC2F2A7}|ECommerenceSession\\ECommerenceSession.csproj|solutionrelative:ecommerencesession\\helpers\\sessionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A67574-A8C0-440B-9BA0-639ABEC2F2A7}|ECommerenceSession\\ECommerenceSession.csproj|c:\\users\\muham\\onedrive\\desktop\\software.f\u0131le2\\ecommerencesession\\ecommerencesession\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2A67574-A8C0-440B-9BA0-639ABEC2F2A7}|ECommerenceSession\\ECommerenceSession.csproj|solutionrelative:ecommerencesession\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A67574-A8C0-440B-9BA0-639ABEC2F2A7}|ECommerenceSession\\ECommerenceSession.csproj|c:\\users\\muham\\onedrive\\desktop\\software.f\u0131le2\\ecommerencesession\\ecommerencesession\\services\\productservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2A67574-A8C0-440B-9BA0-639ABEC2F2A7}|ECommerenceSession\\ECommerenceSession.csproj|solutionrelative:ecommerencesession\\services\\productservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A67574-A8C0-440B-9BA0-639ABEC2F2A7}|ECommerenceSession\\ECommerenceSession.csproj|c:\\users\\muham\\onedrive\\desktop\\software.f\u0131le2\\ecommerencesession\\ecommerencesession\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B2A67574-A8C0-440B-9BA0-639ABEC2F2A7}|ECommerenceSession\\ECommerenceSession.csproj|solutionrelative:ecommerencesession\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A67574-A8C0-440B-9BA0-639ABEC2F2A7}|ECommerenceSession\\ECommerenceSession.csproj|c:\\users\\muham\\onedrive\\desktop\\software.f\u0131le2\\ecommerencesession\\ecommerencesession\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2A67574-A8C0-440B-9BA0-639ABEC2F2A7}|ECommerenceSession\\ECommerenceSession.csproj|solutionrelative:ecommerencesession\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2A67574-A8C0-440B-9BA0-639ABEC2F2A7}|ECommerenceSession\\ECommerenceSession.csproj|c:\\users\\muham\\onedrive\\desktop\\software.f\u0131le2\\ecommerencesession\\ecommerencesession\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B2A67574-A8C0-440B-9BA0-639ABEC2F2A7}|ECommerenceSession\\ECommerenceSession.csproj|solutionrelative:ecommerencesession\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Software.F\u0131le2\\ECommerenceSession\\ECommerenceSession\\Program.cs",
+              "RelativeDocumentMoniker": "ECommerenceSession\\Program.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Software.F\u0131le2\\ECommerenceSession\\ECommerenceSession\\Program.cs",
+              "RelativeToolTip": "ECommerenceSession\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T09:26:50.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Software.F\u0131le2\\ECommerenceSession\\ECommerenceSession\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ECommerenceSession\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Software.F\u0131le2\\ECommerenceSession\\ECommerenceSession\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ECommerenceSession\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T09:26:14.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Software.F\u0131le2\\ECommerenceSession\\ECommerenceSession\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "ECommerenceSession\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Software.F\u0131le2\\ECommerenceSession\\ECommerenceSession\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "ECommerenceSession\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T09:34:40.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Software.F\u0131le2\\ECommerenceSession\\ECommerenceSession\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "ECommerenceSession\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Software.F\u0131le2\\ECommerenceSession\\ECommerenceSession\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "ECommerenceSession\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAH4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T09:10:28.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductServices.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Software.F\u0131le2\\ECommerenceSession\\ECommerenceSession\\Services\\ProductServices.cs",
+              "RelativeDocumentMoniker": "ECommerenceSession\\Services\\ProductServices.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Software.F\u0131le2\\ECommerenceSession\\ECommerenceSession\\Services\\ProductServices.cs",
+              "RelativeToolTip": "ECommerenceSession\\Services\\ProductServices.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwAIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T08:52:52.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Software.F\u0131le2\\ECommerenceSession\\ECommerenceSession\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "ECommerenceSession\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Software.F\u0131le2\\ECommerenceSession\\ECommerenceSession\\Models\\CartItem.cs",
+              "RelativeToolTip": "ECommerenceSession\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T08:44:34.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SessionExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Software.F\u0131le2\\ECommerenceSession\\ECommerenceSession\\Helpers\\SessionExtensions.cs",
+              "RelativeDocumentMoniker": "ECommerenceSession\\Helpers\\SessionExtensions.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Software.F\u0131le2\\ECommerenceSession\\ECommerenceSession\\Helpers\\SessionExtensions.cs",
+              "RelativeToolTip": "ECommerenceSession\\Helpers\\SessionExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T08:36:31.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Software.F\u0131le2\\ECommerenceSession\\ECommerenceSession\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "ECommerenceSession\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Software.F\u0131le2\\ECommerenceSession\\ECommerenceSession\\Controllers\\CartController.cs",
+              "RelativeToolTip": "ECommerenceSession\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T08:32:50.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Software.F\u0131le2\\ECommerenceSession\\ECommerenceSession\\Views\\Product\\Details.cshtml",
+              "RelativeDocumentMoniker": "ECommerenceSession\\Views\\Product\\Details.cshtml",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Software.F\u0131le2\\ECommerenceSession\\ECommerenceSession\\Views\\Product\\Details.cshtml",
+              "RelativeToolTip": "ECommerenceSession\\Views\\Product\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T08:21:43.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Software.F\u0131le2\\ECommerenceSession\\ECommerenceSession\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "ECommerenceSession\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Software.F\u0131le2\\ECommerenceSession\\ECommerenceSession\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "ECommerenceSession\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAkwDcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T08:21:26.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Software.F\u0131le2\\ECommerenceSession\\ECommerenceSession\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "ECommerenceSession\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Software.F\u0131le2\\ECommerenceSession\\ECommerenceSession\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "ECommerenceSession\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T08:21:01.963Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
