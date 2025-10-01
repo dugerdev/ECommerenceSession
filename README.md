@@ -142,6 +142,8 @@ The application comes with a pre-configured set of sample products:
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
+**MIT License** - Bu proje MIT lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICENSE) dosyasına bakın.
+
 ## 👨‍💻 Author
 
 Created with ❤️ using ASP.NET Core MVC
